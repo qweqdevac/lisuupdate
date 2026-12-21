@@ -1,7 +1,7 @@
 //@name shimeji_pets
 //@display-name RISU SHIMEJI
 //@api 3.0
-//@version 1.0.0
+//@version 1.0.2
 //@update-url https://raw.githubusercontent.com/qweqdevac/lisuupdate/main/risu-shimeji.js
 
 // RISU SHIMEJI — RisuAI 시메지 플러그인
@@ -294,7 +294,12 @@ const ICON = {
   clock: '<path d="M12 2.5a9.5 9.5 0 1 0 0 19a9.5 9.5 0 1 0 0-19z M10.7 6.5h2.6v4.8l3.4 2-1.3 2.2-4.7-2.8z"/>',
   dice: '<path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M6.8 8.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0z M14 8.2a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0z M10.4 12a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0z M6.8 15.8a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0z M14 15.8a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0z"/>',
   inbox: '<path d="M4 4h16l2 9v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-6z M6 6.5l-1.3 6H9a3 3 0 0 0 6 0h4.3L18 6.5z"/>',
-  upload: '<path d="M12 3l6 6h-4v6h-4V9H6z M4 17h16v4H4z"/>', size: '<path d="M3 21V11h3.5v4L15 6.5h-4V3h10v10h-3.5V9L9 17.5h4V21z"/>', down: '<path d="M12 16l-6-6h4V3h4v7h4z M4 18h16v3H4z"/>',
+  upload: '<path d="M12 3l6 6h-4v6h-4V9H6z M4 17h16v4H4z"/>',
+  fork: '<path d="M6 2v7a3 3 0 0 0 2 2.8V22h2.4V11.8A3 3 0 0 0 12.4 9V2h-1.8v6h-1V2H7.8v6h-1V2z M16 2c2.4 1 3.6 4 3.6 7.4 0 1.7-1 3-2.4 3.4V22h-2.4V2.2z"/>',
+  gift: '<path class="s" d="M3.5 9h17v4h-17z M5 13h14v8H5z M12 9v12 M12 9C10 4 6 4 6 6.5S10 9 12 9z M12 9c2-5 6-5 6-2.5S14 9 12 9z"/>',
+  store: '<path class="s" d="M3 10l2-6h14l2 6z M5 10v10h14V10 M10 20v-5h4v5"/>', bag: '<path class="s" d="M5 8h14l-1 13H6z M9 8V6.5a3 3 0 0 1 6 0V8"/>',
+  doorin: '<path d="M13 3h7v18h-7v-2.6h4.4V5.6H13z M3 10.7h8.2V7l5 5-5 5v-3.7H3z"/>', doorout: '<path d="M4 3h7v2.6H6.6v12.8H11V21H4z M9 10.7h8.2V7l5 5-5 5v-3.7H9z"/>',
+  gear: '<path d="M10.3 1.8h3.4l.5 2.6 1.9.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.9 2.6.5v3.4l-2.6.5-.8 1.9 1.5 2.2-2.4 2.4-2.2-1.5-1.9.8-.5 2.6h-3.4l-.5-2.6-1.9-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.9-2.6-.5v-3.4l2.6-.5.8-1.9-1.5-2.2 2.4-2.4 2.2 1.5 1.9-.8z M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 1 0 0-6.8z"/>', size: '<path d="M3 21V11h3.5v4L15 6.5h-4V3h10v10h-3.5V9L9 17.5h4V21z"/>', down: '<path d="M12 16l-6-6h4V3h4v7h4z M4 18h16v3H4z"/>',
   talk: "<path d=\"M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M7 9.2a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0z M10.5 9.2a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0z M14 9.2a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0z\" transform=\"translate(0 1)\"/>", one: "<path d=\"M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z\"/>", two: "<path d=\"M2 3h12a1.6 1.6 0 0 1 1.6 1.6v6.8a1.6 1.6 0 0 1-1.6 1.6H8l-4 3v-3H2A1.6 1.6 0 0 1 .4 11.4V4.6A1.6 1.6 0 0 1 2 3z\"/><path d=\"M10 10.5h11.4a1.6 1.6 0 0 1 1.6 1.6v6.3a1.6 1.6 0 0 1-1.6 1.6h-1.6v3l-4-3H10a1.6 1.6 0 0 1-1.6-1.6v-6.3a1.6 1.6 0 0 1 1.6-1.6z\" fill=\"#fff\"/>", globe: "<path d=\"M12 2a10 10 0 1 1 0 20a10 10 0 1 1 0-20z M12 4.6c-1.6 1.9-2.6 4.5-2.6 7.4s1 5.5 2.6 7.4c1.6-1.9 2.6-4.5 2.6-7.4S13.6 6.5 12 4.6z M4.7 10.6h14.6v2.8H4.7z\"/>", face: "<path d=\"M12 2a10 10 0 1 1 0 20a10 10 0 1 1 0-20z M7.6 9.6a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0z M13.2 9.6a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0-3.2 0z M7.3 13.6c1 2.2 2.8 3.4 4.7 3.4s3.7-1.2 4.7-3.4z\"/>", link: "<path d=\"M8 3.5a3.5 3.5 0 1 1 0 7a3.5 3.5 0 1 1 0-7z M16 3.5a3.5 3.5 0 1 1 0 7a3.5 3.5 0 1 1 0-7z M1.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5z M11.6 20c.1-2.2-.6-4.2-1.9-5.7a6.5 6.5 0 0 1 12.8 5.7z\"/>", chip: "<path d=\"M7 5h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z M9 9v6h6V9z M8 1.5h2v3H8z M14 1.5h2v3h-2z M8 19.5h2v3H8z M14 19.5h2v3h-2z M1.5 8h3v2h-3z M1.5 14h3v2h-3z M19.5 8h3v2h-3z M19.5 14h3v2h-3z\"/>", minus: "<path d=\"M3 10h18v4H3z\"/>", send: "<path d=\"M3 11.2L21 3l-6.5 18-3.2-7.3z M11.3 13.7L21 3\"/>", many: "<path d=\"M2 2.5h9a1.4 1.4 0 0 1 1.4 1.4v5a1.4 1.4 0 0 1-1.4 1.4H6.5L3.5 12.6v-2.3H2A1.4 1.4 0 0 1 .6 8.9v-5A1.4 1.4 0 0 1 2 2.5z M13 6.5h9a1.4 1.4 0 0 1 1.4 1.4v5a1.4 1.4 0 0 1-1.4 1.4h-1.5v2.3l-3-2.3H13a1.4 1.4 0 0 1-1.4-1.4v-5A1.4 1.4 0 0 1 13 6.5z M5 13.5h9a1.4 1.4 0 0 1 1.4 1.4v5a1.4 1.4 0 0 1-1.4 1.4H9.5l-3 2.3v-2.3H5a1.4 1.4 0 0 1-1.4-1.4v-5A1.4 1.4 0 0 1 5 13.5z\"/>"
 };
 const svg = (n, z) => `<svg width="${z}" height="${z}" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]}</svg>`;
@@ -413,6 +418,57 @@ textarea{font:inherit;color:inherit;user-select:text;-webkit-user-select:text}te
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
 @media (max-width:700px){.qrow{flex-direction:column;gap:4px}.trw{flex-direction:column;gap:4px}.trl{width:auto;padding:0}.rh{flex-wrap:wrap}.rh b{flex:1}.rh small{order:5;flex-basis:100%;white-space:normal}#ov{padding:0}.tset{max-width:none}.pn{border:0;border-radius:0;box-shadow:none;width:100%;height:100%}.rl{width:60px}.mn{padding:14px}.cv{flex-direction:column;height:auto}.pt{width:100%;height:230px;min-height:0}.ed{flex-direction:column}.rc{min-height:0}.st{width:100%;height:160px}.gr{grid-template-columns:1fr}.tt h2{font-size:24px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* 시메지월드 */
+.wd{flex:1;min-height:0;position:relative;display:flex;flex-direction:column;overflow:hidden}
+.wcn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 8px;border:2.5px solid var(--line);border-radius:16px;background:var(--card);font-size:14px;font-weight:900;flex:none}
+.wm{flex:1;position:relative;overflow:hidden;background:#edf1e6;background-image:radial-gradient(#d9e0cf 1.3px,transparent 1.5px);background-size:12px 12px}.wm.img{background-size:cover;background-position:center}
+.wpath{position:absolute;inset:0}.wpath svg{width:100%;height:100%}
+.wpl{display:inline-flex;align-items:center;gap:3px;height:22px;padding:0 9px;border:2.5px solid #111;border-radius:11px;background:#fff;color:#111;font-size:11.5px;font-weight:900;white-space:nowrap;line-height:1}
+.wsh,.whs{position:absolute;display:flex;flex-direction:column;align-items:center;gap:0}.wsh img,.whs img{width:100%;display:block;pointer-events:none}.wsh .wpl,.whs .wpl{margin-top:-10px;position:relative}
+.wsh{left:50%;top:3%;width:clamp(84px,14%,124px);transform:translateX(-50%)}
+.whs{width:clamp(70px,12.5%,112px)}.whs.off img{filter:none}
+.wz{position:absolute;right:-6px;top:-4px;font-family:Gaegu,'Noto Sans KR',sans-serif;font-size:20px;font-weight:900;color:#111;line-height:1}.wz small{font-size:14px}
+.wpt{position:absolute;bottom:16%;width:clamp(64px,11%,96px);aspect-ratio:1;transform:translateX(-50%)}.wpt img{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)}
+.wfb{position:absolute;right:-10px;top:-6px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;background:#fff;color:#111;border:2.5px solid #111;border-radius:9px 11px 8px 10px;font-family:Gaegu,'Noto Sans KR',sans-serif;font-weight:900;font-size:18px}
+.wpp{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);width:min(400px,calc(100% - 24px));max-height:calc(100% - 28px);overflow:auto;background:var(--panel);border:2.5px solid var(--line);border-radius:16px;box-shadow:5px 5px 0 var(--sh);padding:12px;z-index:5}
+.wpp.hs{bottom:84px}
+.wpp.reg{left:auto;right:14px;top:14px;bottom:auto;transform:none;width:min(330px,calc(100% - 28px))}
+.wph{display:flex;align-items:center;gap:8px;font-size:15px}.wph b{font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wbl{display:inline-flex;align-items:center;gap:6px;flex:none}.wcl{display:inline-flex;gap:4px}.wcl i,.wcl button{width:16px;height:14px;border:2.5px solid var(--line);border-radius:5px;background:var(--card)}.wcl .on{background:var(--acc)}
+.wcl.big button{width:24px;height:20px}
+.wpr{display:flex;gap:8px;margin-top:10px}
+.wpb{flex:1;height:40px;border:2.5px solid var(--line);border-radius:12px;background:var(--card);box-shadow:2px 2px 0 var(--sh);gap:6px;font-size:13px;font-weight:900;padding:0 12px;white-space:nowrap}.wpb.d{background:var(--acc);color:var(--accfg)}.wpb:disabled{opacity:.4;cursor:default}
+.wbg{display:flex;align-items:center;gap:4px;margin-top:8px;font-size:11.5px;font-weight:800;color:var(--sub)}
+.wiv{display:grid;grid-template-columns:repeat(auto-fill,64px);gap:10px;margin-top:8px;padding:6px 6px 0;max-height:190px;overflow:auto}
+.wit{position:relative;width:64px;height:78px;border:2.5px solid var(--line);border-radius:12px;background:var(--card);flex-direction:column;gap:2px;padding-top:4px}.wit.on{background:#fff7d6;color:#111;box-shadow:2px 2px 0 var(--sh)}
+.wif{display:inline-flex;align-items:center;gap:2px;font-size:10.5px;font-weight:800;color:var(--sub)}.wit.on .wif{color:#333}
+.wct{position:absolute;right:-7px;top:-7px;min-width:20px;height:20px;padding:0 5px;border:2.5px solid var(--line);border-radius:10px;background:var(--acc);color:var(--accfg);font-size:11px;font-weight:900;line-height:15px;text-align:center}
+.wem{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:13px;font-weight:700;color:var(--sub)}.wem .wpb{flex:none}
+.wi{display:block;object-fit:contain;pointer-events:none}.wco{display:inline-flex}.wco svg{display:block}
+.wsc{flex:1;min-height:0;overflow:auto;padding:16px 18px}
+.wsg{display:inline-flex;gap:2px;padding:3px;border:2.5px solid var(--line);border-radius:12px;background:var(--card)}.wsg button{height:30px;padding:0 16px;border-radius:9px;font-size:13px;font-weight:900}.wsg .on{background:var(--acc);color:var(--accfg)}
+.wgr{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:14px;margin-top:16px}
+.wcd{position:relative;height:150px;border:2.5px solid var(--line);border-radius:16px;background:var(--card);box-shadow:3px 3px 0 var(--sh);flex-direction:column;gap:6px}.wcd b{font-size:13.5px;font-weight:900;line-height:1}
+.wcd.on{background:#fff7d6;color:#111;box-shadow:4px 4px 0 var(--sh);outline:2.5px solid var(--line);outline-offset:2px}
+.wcd.add{border-style:dashed;box-shadow:none;background:none}
+.wmt{display:flex;gap:9px;font-size:12px;font-weight:800;line-height:1}.wmt>span{display:inline-flex;align-items:center;gap:3px}
+.wbd{position:absolute;right:8px;top:8px;display:inline-flex;align-items:center;gap:2px;height:22px;padding:0 7px;border:2.5px solid var(--line);border-radius:11px;background:var(--card);color:var(--ink);font-size:11.5px;font-weight:900}
+.wbr{flex:none;display:flex;align-items:center;gap:10px;padding:12px 18px;border-top:2.5px solid var(--line);background:var(--panel)}
+.wbt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.wbt b{font-size:14px;font-weight:900}.wbt span{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:800;color:var(--sub)}
+.wbuy{height:44px;padding:0 18px;border:2.5px solid var(--line);border-radius:12px;background:var(--acc);color:var(--accfg);box-shadow:2px 2px 0 var(--sh);gap:6px;font-size:14px;font-weight:900;flex:none}.wbuy:disabled{opacity:.45;cursor:default}
+.wbr.hs .wpb{flex:none}
+.wrw{display:flex;align-items:center;gap:10px;margin-top:12px}.wrw>span:first-child{width:40px;flex:none;font-size:12px;font-weight:900;color:var(--sub)}.wrw small{font-size:12px;font-weight:800;color:var(--sub)}
+.wtx{flex:1;min-width:0;height:36px;border:2.5px solid var(--line);border-radius:10px;padding:0 10px;font-size:13.5px;font-weight:700;background:var(--card)}
+.wpk{display:grid;grid-template-columns:repeat(5,40px);gap:6px}.wic{width:40px;height:40px;border:2.5px solid var(--line);border-radius:10px;background:var(--card)}.wic.on{background:#fff7d6;box-shadow:2px 2px 0 var(--sh)}.wic.up{border-style:dashed}
+.wst{display:inline-flex;align-items:center;gap:6px}.wst button{width:32px;height:32px;border:2.5px solid var(--line);border-radius:9px;background:var(--card);font-weight:900}.wst b{display:inline-flex;align-items:center;gap:4px;min-width:56px;justify-content:center;font-size:14px;font-weight:900}
+.wrm{flex:1;position:relative;overflow:hidden;background:#f6f3ec}.wrm.img{background-size:cover;background-position:center}
+.wwin{position:absolute;left:12%;top:10%;width:22%;height:28%;border:2.5px solid #111;border-radius:12px;background:#dff1f7;background-image:linear-gradient(90deg,transparent calc(50% - 1.25px),#111 calc(50% - 1.25px) calc(50% + 1.25px),transparent calc(50% + 1.25px)),linear-gradient(0deg,transparent calc(50% - 1.25px),#111 calc(50% - 1.25px) calc(50% + 1.25px),transparent calc(50% + 1.25px))}
+.wflr{position:absolute;left:0;right:0;top:58%;bottom:0;background:#e8e0cf;border-top:2.5px solid #111;background-image:repeating-linear-gradient(90deg,transparent 0 58px,#d8cdb6 58px 60.5px)}
+.wgd{position:absolute;transform:translate(-50%,-100%)}
+.wsl{position:absolute;left:44%;top:62%;width:clamp(110px,22%,160px);aspect-ratio:1;transform:translate(-50%,-80%)}.wsl img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff)}.wsl .wfb{right:0;top:0}
+.wout{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);padding:8px 14px;border:2.5px solid #111;border-radius:12px;background:#fff;color:#111;font-size:13px;font-weight:900}
+@media (max-width:560px){.wbr{padding:10px 12px}.wbr.hs{flex-wrap:wrap}.wgr{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:12px}.wcd{height:128px}.wpp.reg{left:12px;right:12px;width:auto}}
 `;
 
 function toast(msg) { S.toast = msg; paintToast(); clearTimeout(toast.t); toast.t = setTimeout(() => { S.toast = null; paintToast(); }, 1900); }
@@ -437,8 +493,14 @@ const toggle = (id) => { const on = !!meta(id).on; return h('button', { class: '
 function render() {
   document.documentElement.dataset.theme = S.index.theme;
   const ch = cur(), v = S.view;
+  if (WVIEWS.has(v)) {   // 시메지월드 (햄버거 메뉴)
+    pvTok++; const ov = document.getElementById('ov'); ov.className = ''; ov.replaceChildren(renderWorld()); paintToast();
+    if (v === 'world') mapLoop(); else mapTok++;
+    return;
+  }
+  mapTok++;
   const title = v === 'home' ? '홈' : v === 'create' ? '캐릭터 생성' : v === 'edit' ? '모션' : v === 'talk' ? '대화 설정' : v === 'log' ? '일지' : (ch ? ch.name : '');
-  const back = v === 'edit' ? () => go('char') : v === 'create' ? () => go('home') : null;
+  const back = v === 'edit' ? () => go('char') : v === 'create' ? () => go('home') : v === 'home' && S.fromWorld ? () => wgo('world') : null;
   const head = h('header', { class: 'hd' },
     back ? btn('ib', '돌아가기', 'back', 22, back) : h('span', { class: 'ib', style: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center' } }, ic('star', 20)),
     h('h1', null, title), h('span', { class: 'sp' }),
@@ -494,10 +556,10 @@ function viewChar(ch) {
 
 /* ---------- 말 (세계관 · 성격 · 관계) ---------- */
 const TAGS = ['집착', '좋아함', '친함', '앙숙', '어색함', '무관심'];   // 감정 태그: 한쪽이 상대를 어떻게 느끼는지 (방향별, 엇갈려도 됨)
-const QUIPS = [['poke', '톡 침', '누가 갑자기 톡 찔렀을 때'], ['pat', '쓰다듬기', '머리를 쓰다듬어 줄 때'], ['grab', '잡힘', '뒷덜미를 잡혀 들어 올려졌을 때'], ['struggle', '버둥', '들린 채로 버둥거릴 때'],
-  ['fall', '떨어짐', '공중에서 놓여 떨어질 때'], ['land', '착지', '땅에 착지했을 때'], ['yawn', '하품', '하품할 때'], ['eat', '먹기', '간식을 먹을 때'], ['greet', '만남 인사', '다른 사람에게 다가가 말을 걸 때']];   // 기본 대사 상황
+const QUIPS = [['poke', '톡 침', '신이 갑자기 톡 찔렀을 때'], ['pat', '쓰다듬기', '신이 머리를 쓰다듬어 줄 때'], ['grab', '잡힘', '신에게 뒷덜미를 잡혀 들어 올려졌을 때'], ['struggle', '버둥', '들린 채로 버둥거릴 때'],
+  ['fall', '떨어짐', '신이 공중에서 놓아 떨어질 때'], ['land', '착지', '땅에 착지했을 때'], ['yawn', '하품', '하품할 때'], ['eat', '먹기', '간식을 먹을 때'], ['greet', '만남 인사', '다른 캐릭터에게 다가가 말을 걸 때'], ['hungry', '배고픔', '배가 고플 때']];   // 기본 대사 상황
 const QUIP_N = 5, QUIP_P = 0.25, QUIP_GAP = 20000;   // 상황마다 5개 / 반응마다 25% 확률 / 같은 시메지는 20초 간격
-const TOPICS = ['오늘 먹은 것', '날씨', '요즘 빠져 있는 것', '어젯밤 꿈', '일·공부 이야기', '취미', '좋아하는 음식', '싫어하는 것', '주말 계획', '어릴 때 추억', '최근 짜증 났던 일', '갖고 싶은 것', '서로에 대한 불만', '서로 칭찬하기', '숨기고 있는 비밀', '무서운 것', '가 보고 싶은 곳', '잠버릇', '오늘 옷차림', '화면 주인(사용자) 이야기'];   // 기본 대화 주제
+const TOPICS = ['오늘 먹은 것', '날씨', '요즘 빠져 있는 것', '어젯밤 꿈', '일·공부 이야기', '취미', '좋아하는 음식', '싫어하는 것', '주말 계획', '어릴 때 추억', '최근 짜증 났던 일', '갖고 싶은 것', '서로에 대한 불만', '서로 칭찬하기', '숨기고 있는 비밀', '무서운 것', '가 보고 싶은 곳', '잠버릇', '오늘 옷차림', '신 이야기'];   // 기본 대화 주제
 function topic() { const l = TCFG().topics.filter(Boolean); if (!l.length) return ''; const pool = l.length > 1 ? l.filter(x => x !== E.lastTopic) : l; return (E.lastTopic = pool[Math.floor(Math.random() * pool.length)]); }   // 대화 주제 하나 (직전 것은 피함)
 const BONDS = ['가족', '연인', '헤어진 연인', '친구', '소꿉친구', '동료', '선후배', '라이벌', '동거인'];   // 관계 태그: 둘 사이의 사실 (한 쌍에 하나, 양쪽 공통)
 const tk = ch => ch.talk || (ch.talk = { world: '', persona: '', rel: {} });
@@ -780,6 +842,220 @@ const endDrag = e => {
 };
 document.addEventListener('pointerup', endDrag); document.addEventListener('pointercancel', endDrag);
 
+/* ---------- 시메지월드 (햄버거 메뉴 홈: 맵 · 상점 · 집) ----------
+   - 돈: 리스 AI 답이 올 때마다 COIN_PER_REPLY (같은 메시지는 한 번만)
+   - 상점에서 사면 가방으로, 캐릭터를 눌러 가방에서 골라 선물
+   - 음식 = 위장 채움(실제 시간으로 BELLY_STEP 마다 한 칸 줄어듦), 물건 = 받은 캐릭터 집 안에 놓임
+   - 그림: ART 칸이 비어 있으면 플레이스홀더. 받은 그림을 dataURL 로 넣으면 그걸로 그림 */
+const WKEY = 'shimeji:world', COIN_PER_REPLY = 10, BELLY_MAX = 5, BELLY_STEP = 2 * 3600 * 1000, SEEN_MAX = 500;
+const ART = { map: '', shop: '', houses: [''], room: '', items: {} };   // 받은 그림을 넣을 자리 (빈 칸 = 플레이스홀더)
+const ITEMS = [   // 기본 상점 목록. fill = 위장 채움 칸 (음식만)
+  { id: 'rice', name: '주먹밥', kind: 'food', price: 20, fill: 2 }, { id: 'pudding', name: '푸딩', kind: 'food', price: 30, fill: 1 },
+  { id: 'apple', name: '사과', kind: 'food', price: 15, fill: 1 }, { id: 'coffee', name: '커피', kind: 'food', price: 25, fill: 1 },
+  { id: 'cake', name: '케이크', kind: 'food', price: 60, fill: 3 }, { id: 'ramen', name: '라면', kind: 'food', price: 40, fill: 4 },
+  { id: 'cushion', name: '쿠션', kind: 'goods', price: 80 }, { id: 'plant', name: '화분', kind: 'goods', price: 120 },
+  { id: 'lamp', name: '스탠드', kind: 'goods', price: 150 }, { id: 'bear', name: '곰인형', kind: 'goods', price: 200 },
+  { id: 'book', name: '책', kind: 'goods', price: 60 }, { id: 'mirror', name: '거울', kind: 'goods', price: 180 }];
+const ISVG = (() => {   // 기본 아이템 플레이스홀더 (종이 스티커 느낌)
+  const o = 'stroke="#111" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"';
+  return {
+    rice: `<path d="M24 7C15 7 7 23 7 33c0 6 5 9 17 9s17-3 17-9C41 23 33 7 24 7z" fill="#fff" ${o}/><path d="M13 30h22v10.5c-3 1-7 1.5-11 1.5s-8-.5-11-1.5z" fill="#2b2b2b" ${o}/>`,
+    pudding: `<path d="M12 38l4-22h16l4 22z" fill="#ffe08a" ${o}/><path d="M16 16c1-5 4-7 8-7s7 2 8 7c-3 2-13 2-16 0z" fill="#8a5a2b" ${o}/><path d="M7 38h34v4H7z" fill="#fff" ${o}/>`,
+    apple: `<path d="M24 15c-4-3-14-3-15 8-1 10 6 19 11 19 2 0 3-1 4-1s2 1 4 1c5 0 12-9 11-19-1-11-11-11-15-8z" fill="#ff8a80" ${o}/><path d="M24 15c0-4 1-7 4-9" fill="none" ${o}/><path d="M26 10c3-3 7-3 9-1-2 3-6 4-9 1z" fill="#9ed36a" ${o}/>`,
+    coffee: `<path d="M10 16h24l-2 24H12z" fill="#fff" ${o}/><path d="M34 21c5 0 6 8 0 9" fill="none" ${o}/><path d="M11 23h22" fill="none" ${o}/><path d="M18 6c-2 3 2 4 0 7M25 6c-2 3 2 4 0 7" fill="none" ${o}/>`,
+    cake: `<path d="M8 26h32v14H8z" fill="#fff" ${o}/><path d="M8 26c3 4 6 4 8 0 2 4 6 4 8 0 2 4 6 4 8 0 2 4 5 4 8 0" fill="#ffc2d6" ${o}/><path d="M24 12v10" fill="none" ${o}/><path d="M24 6c-2 2-2 4 0 5 2-1 2-3 0-5z" fill="#ffd84a" ${o}/>`,
+    ramen: `<path d="M6 22h36c0 10-8 18-18 18S6 32 6 22z" fill="#fff" ${o}/><path d="M12 22c2-4 4 4 6 0s4 4 6 0 4 4 6 0 4 4 6 0" fill="none" ${o}/><path d="M30 6l-8 16M36 8l-10 14" fill="none" ${o}/>`,
+    cushion: `<path d="M8 14c5 2 27 2 32 0 2 8 2 16 0 22-5-2-27-2-32 0-2-6-2-14 0-22z" fill="#c9e3ff" ${o}/><circle cx="24" cy="25" r="2.4" fill="#111"/>`,
+    plant: `<path d="M15 30h18l-3 12H18z" fill="#e8a26b" ${o}/><path d="M24 30c0-8 0-12-3-18-6 2-7 10 3 18zM24 30c0-6 2-10 7-13 4 4 1 11-7 13z" fill="#9ed36a" ${o}/>`,
+    lamp: `<path d="M16 8h16l5 14H11z" fill="#ffe08a" ${o}/><path d="M24 22v14" fill="none" ${o}/><path d="M15 40c0-3 4-4 9-4s9 1 9 4z" fill="#fff" ${o}/>`,
+    bear: `<circle cx="14" cy="13" r="5" fill="#d9b48a" ${o}/><circle cx="34" cy="13" r="5" fill="#d9b48a" ${o}/><path d="M24 9c8 0 13 5 13 12 0 6-5 9-13 9s-13-3-13-9c0-7 5-12 13-12z" fill="#d9b48a" ${o}/><path d="M14 30c-2 4-2 9 1 12h18c3-3 3-8 1-12" fill="#d9b48a" ${o}/><circle cx="19.5" cy="19" r="1.6" fill="#111"/><circle cx="28.5" cy="19" r="1.6" fill="#111"/><path d="M22 23.5q2 1.6 4 0" fill="none" ${o}/>`,
+    book: `<path d="M8 12c6-2 11-1 16 2 5-3 10-4 16-2v26c-6-2-11-1-16 2-5-3-10-4-16-2z" fill="#fff" ${o}/><path d="M24 14v26" fill="none" ${o}/><path d="M12 18c3-1 6-1 8 0M12 23c3-1 6-1 8 0" fill="none" ${o}/>`,
+    mirror: `<path d="M24 6c8 0 12 6 12 14s-4 14-12 14-12-6-12-14S16 6 24 6z" fill="#dff1f7" ${o}/><path d="M18 14c1-3 3-4 5-4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M24 34v6M16 42h16" fill="none" ${o}/>`
+  };
+})();
+const ICONS_PICK = Object.keys(ISVG);
+const svgUrlW = s => `data:image/svg+xml,${encodeURIComponent(s)}`;
+const PH = {   // 맵·상점·집·방 플레이스홀더
+  shop: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g stroke="#111" stroke-width="2.6" stroke-linejoin="round"><path d="M16 48h68v44H16z" fill="#fff"/><path d="M8 48L20 18h60l12 30z" fill="#fff"/>${[0, 1, 2, 3, 4, 5].map(i => `<path d="M${8 + i * 14} 48q7 10 14 0" fill="${i % 2 ? '#fff' : '#111'}"/>`).join('')}<path d="M30 92V66h18v26z" fill="#e9e9e4"/><path d="M56 64h20v14H56z" fill="#dff1f7"/></g></svg>`,
+  house: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g stroke="#111" stroke-width="2.6" stroke-linejoin="round"><path d="M16 48h68v44H16z" fill="#fff"/><path d="M8 52L50 14l42 38z" fill="#fff"/><path d="M42 92V68a8 8 0 0 1 16 0v24z" fill="#e9e9e4"/><path d="M22 60h14v14H22z" fill="#dff1f7"/><path d="M64 60h14v14H64z" fill="#dff1f7"/></g></svg>`
+};
+const itemOf = id => ITEMS.find(x => x.id === id) || (W.items || []).find(x => x.id === id) || null;
+const itemSrc = it => (it && (it.img || ART.items[it.id])) || (it && ISVG[it.icon || it.id] ? svgUrlW(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">${ISVG[it.icon || it.id]}</svg>`) : '');
+const itemImg = (it, z) => h('img', { class: 'wi', src: itemSrc(it), alt: '', style: { width: z + 'px', height: z + 'px' } });
+
+let W = { coins: 0, bag: {}, items: [], belly: {}, house: {}, houseKind: {}, seen: [] };
+let wsaveT = null;
+async function loadWorld() { const w = await store.get(WKEY, null); if (w && typeof w === 'object') W = Object.assign(W, w); for (const k of ['bag', 'belly', 'house', 'houseKind']) if (!W[k] || typeof W[k] !== 'object') W[k] = {}; if (!Array.isArray(W.items)) W.items = []; if (!Array.isArray(W.seen)) W.seen = []; }
+function wdirty() { clearTimeout(wsaveT); wsaveT = setTimeout(wflush, 400); }
+async function wflush() { clearTimeout(wsaveT); try { await store.set(WKEY, W); } catch (e) { toast('저장하지 못했어요'); } }
+
+/* 위장: 마지막으로 정한 값과 시각만 저장하고 지금 값은 실제 시간으로 계산 (리스를 꺼 둬도 줄어듦) */
+function bellyOf(id) { const b = W.belly[id]; if (!b) { W.belly[id] = { v: BELLY_MAX, t: Date.now() }; wdirty(); return BELLY_MAX; } return clamp(b.v - (Date.now() - b.t) / BELLY_STEP, 0, BELLY_MAX); }
+function feed(id, n) { W.belly[id] = { v: Math.min(BELLY_MAX, bellyOf(id) + n), t: Date.now() }; }
+const hungry = id => bellyOf(id) < 1;
+
+/* 돈: 리스 AI 답 (같은 메시지를 다시 생성·수정해도 한 번만) */
+function onReply(arg) {
+  try {
+    const { chat, messageIndex, characterIndex, chatIndex } = arg || {}; if (!chat || messageIndex == null || messageIndex < 0) return;
+    const m = chat.message && chat.message[messageIndex]; if (m && m.role && m.role !== 'char') return;
+    const key = `${(m && m.chatId) || ''}|${characterIndex}:${chatIndex}:${messageIndex}`;
+    if (W.seen.includes(key)) return;
+    W.seen.push(key); if (W.seen.length > SEEN_MAX) W.seen.splice(0, W.seen.length - SEEN_MAX);
+    W.coins += COIN_PER_REPLY; wdirty();
+    const c = document.getElementById('wcoin'); if (c) c.lastChild.textContent = W.coins.toLocaleString();
+  } catch (e) {}
+}
+
+/* ---- 화면 ---- */
+const WVIEWS = new Set(['world', 'shop', 'house']);
+const coinIc = z => h('span', { class: 'wco', html: `<svg width="${z}" height="${z}" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.6" fill="#ffd84a" stroke="#111" stroke-width="2.4"/><path d="M12 6.8l1.5 3.4 3.7.4-2.8 2.5.8 3.6L12 14.9l-3.2 1.8.8-3.6-2.8-2.5 3.7-.4z" fill="#111"/></svg>` });
+const coinChip = () => h('span', { class: 'wcn', id: 'wcoin', 'aria-label': '가진 돈' }, coinIc(18), W.coins.toLocaleString());
+function bellyCells(id) { const v = Math.ceil(bellyOf(id) - 1e-9); return h('span', { class: 'wbl', 'aria-label': `위장 ${v}/${BELLY_MAX}` }, ic('fork', 15), h('span', { class: 'wcl' }, [...Array(BELLY_MAX)].map((_, i) => h('i', { class: i < v ? 'on' : '' })))); }
+const pill = (label, icon, on, dark, extra) => h('button', { class: 'wpb' + (dark ? ' d' : ''), onclick: on, ...(extra || {}) }, icon ? ic(icon, 17) : null, label);
+const onIds = () => S.index.chars.filter(c => S.chars[c.id]);
+const houseSrc = id => { const list = ART.houses.filter(Boolean); if (!list.length) return svgUrlW(PH.house); const k = W.houseKind[id] ?? onIds().findIndex(c => c.id === id); return list[((k % list.length) + list.length) % list.length]; };
+
+function renderWorld() {
+  const v = S.view;
+  const title = v === 'shop' ? '상점' : v === 'house' ? `${S.chars[S.wHouse]?.name || ''}의 집` : '시메지월드';
+  const head = h('header', { class: 'hd' },
+    v !== 'world' ? btn('ib', '돌아가기', 'back', 22, () => wgo('world')) : h('span', { class: 'ib', style: { display: 'inline-flex', alignItems: 'center', justifyContent: 'center' } }, ic('star', 20)),
+    h('h1', null, title), h('span', { class: 'sp' }), coinChip(), h('span', { style: { width: '6px' } }),
+    btn('ib', '설정', 'gear', 22, () => { S.fromWorld = true; S.wpop = null; go('home', null); }),
+    btn('ib', S.index.theme === 'dark' ? '라이트 모드로' : '다크 모드로', S.index.theme === 'dark' ? 'moon' : 'sun', 22, toggleTheme),
+    btn('ib', '닫기', 'close', 22, closeUI));
+  const body = v === 'shop' ? viewShop() : v === 'house' ? viewHouse() : viewMap();
+  return h('div', { class: 'pn', role: 'dialog', 'aria-label': 'RISU SHIMEJI' }, head, h('div', { class: 'wd' }, body));
+}
+function wgo(view, id) { S.view = view; if (view === 'house') S.wHouse = id; S.wpop = null; S.wsel = null; S.wreg = null; render(); }
+
+/* 맵: 배경 + 상점 + 캐릭터마다 집 + 켜 둔 시메지 (돌아다님) */
+const HSLOT = [[.14, .26], [.70, .10], [.82, .44], [.06, .52], [.56, .58], [.30, .62], [.90, .78], [.40, .10]];   // 집 자리 (맵 비율)
+function viewMap() {
+  const list = onIds(), map = h('div', { class: 'wm' + (ART.map ? ' img' : ''), style: ART.map ? { backgroundImage: `url("${ART.map}")` } : null });
+  if (!ART.map) map.append(h('span', { class: 'wpath', html: '<svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><path d="M-2 43C25 37 40 52 62 42S90 30 102 34M47 46C47 30 50 24 50 12" fill="none" stroke="#e3dccc" stroke-width="5" stroke-linecap="round"/></svg>' }));
+  map.append(h('button', { class: 'wsh', 'aria-label': '상점', onclick: () => wgo('shop') }, h('img', { src: ART.shop || svgUrlW(PH.shop), alt: '' }), h('span', { class: 'wpl' }, ic('store', 13), '상점')));
+  list.forEach((c, i) => {
+    const [x, y] = HSLOT[i % HSLOT.length], off = !c.on, ch = S.chars[c.id];
+    map.append(h('button', { class: 'whs' + (off ? ' off' : ''), style: { left: x * 100 + '%', top: y * 100 + '%' }, 'aria-label': `${ch.name}의 집`, onclick: () => wgo('house', c.id) },
+      h('img', { src: houseSrc(c.id), alt: '' }), off ? h('span', { class: 'wz', 'aria-hidden': 'true' }, 'z', h('small', null, 'z')) : null, h('span', { class: 'wpl' }, ch.name)));
+  });
+  const pets = list.filter(c => c.on);
+  pets.forEach((c, i) => map.append(h('button', { class: 'wpt', 'data-pet': c.id, 'aria-label': S.chars[c.id].name, style: { left: (mapPet(c.id, i, pets.length).x * 100) + '%' }, onclick: e => { e.stopPropagation(); S.wpop = { id: c.id, gift: false }; S.wsel = null; render(); } },
+    h('img', { src: firstFrame(S.chars[c.id]), alt: '' }), hungry(c.id) ? h('span', { class: 'wfb', 'aria-label': '배고픔' }, ic('fork', 16)) : null)));
+  map.addEventListener('click', () => { if (S.wpop) { S.wpop = null; render(); } });
+  const pop = S.wpop && S.chars[S.wpop.id] ? petPop(S.wpop.id, false) : null;
+  return [map, pop];
+}
+/* 맵 위 시메지: 서 있다가 걷다가 (그림은 그 캐릭터의 서 있기·걷기 프레임) */
+const MP = {};
+function mapPet(id, i, n) { if (!MP[id]) MP[id] = { x: 0.2 + 0.6 * ((i + 0.5) / Math.max(1, n)), dir: -1, walk: false, until: 0, fi: 0 }; return MP[id]; }
+let mapTok = 0;
+function mapLoop() {
+  const tok = ++mapTok; let last = performance.now();
+  const step = () => {
+    if (tok !== mapTok || !WVIEWS.has(S.view) || S.view !== 'world') return;
+    const now = performance.now(), dt = Math.min(0.1, (now - last) / 1000); last = now;
+    for (const el of document.querySelectorAll('.wpt')) {
+      const id = el.dataset.pet, ch = S.chars[id], m = MP[id]; if (!ch || !m) continue;
+      if (S.wpop && S.wpop.id === id) { m.walk = false; }
+      else if (now > m.until) { m.walk = !m.walk && Math.random() < (hungry(id) ? 0.25 : 0.6); m.until = now + (m.walk ? rand(1800, 4200) : rand(1500, 4000)); if (m.walk) m.dir = m.x < 0.12 ? 1 : m.x > 0.88 ? -1 : Math.random() < 0.5 ? -1 : 1; }
+      if (m.walk) { m.x = clamp(m.x + m.dir * 0.045 * dt, 0.06, 0.94); if (m.x <= 0.06 || m.x >= 0.94) m.until = 0; el.style.left = m.x * 100 + '%'; }
+      const mo = ch.motions.find(x => x.key === (m.walk ? 'walk' : 'idle') && x.frames.length) || ch.motions.find(x => x.frames.length);
+      if (mo) { const tl = timeline(mo); m.ft = (m.ft || 0) + dt * 1000; const cur = tl[m.fi % tl.length]; if (!cur || m.ft >= cur.ms) { m.ft = 0; m.fi = (m.fi + 1) % Math.max(1, tl.length); } const f = tl[m.fi % tl.length]; const src = f && ch.frames[f.f] ? ch.frames[f.f].src : ''; const img = el.firstChild; if (src && img.getAttribute('src') !== src) img.setAttribute('src', src); }
+      el.firstChild.style.transform = `scaleX(${m.dir > 0 ? -1 : 1})`;
+    }
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+/* 캐릭터를 누르면: 위장 + 선물하기 + 집으로 / 선물하기 → 가방에서 고르기 */
+function petPop(id, inHouse) {
+  const ch = S.chars[id], c = meta(id), gift = S.wpop && S.wpop.gift;
+  if (!gift) return h('div', { class: 'wpp' + (inHouse ? ' hs' : ''), role: 'dialog', 'aria-label': ch.name, onclick: e => e.stopPropagation() },
+    h('div', { class: 'wph' }, h('b', null, ch.name), h('span', { class: 'sp' }), bellyCells(id)),
+    h('div', { class: 'wpr' }, pill('선물하기', 'gift', () => { S.wpop = { id, gift: true }; S.wsel = null; render(); }, true),
+      c.on ? pill('집으로', 'doorin', () => { S.wpop = null; setOn(id, false); }) : pill('데리고 나오기', 'doorout', () => { S.wpop = null; setOn(id, true); })));
+  const have = Object.keys(W.bag).filter(k => W.bag[k] > 0 && itemOf(k));
+  const sel = S.wsel && W.bag[S.wsel] > 0 ? itemOf(S.wsel) : null;
+  return h('div', { class: 'wpp g' + (inHouse ? ' hs' : ''), role: 'dialog', 'aria-label': `${ch.name}에게 선물`, onclick: e => e.stopPropagation() },
+    h('div', { class: 'wph' }, h('b', null, `${ch.name}에게 선물`), h('span', { class: 'sp' }), bellyCells(id)),
+    h('div', { class: 'wbg' }, ic('bag', 13), '가방'),
+    have.length ? h('div', { class: 'wiv' }, have.map(k => { const it = itemOf(k); return h('button', { class: 'wit' + (S.wsel === k ? ' on' : ''), 'aria-label': `${it.name} ${W.bag[k]}개`, 'aria-pressed': String(S.wsel === k), onclick: () => { S.wsel = k; render(); } },
+      itemImg(it, 40), h('span', { class: 'wif' }, it.kind === 'food' ? [ic('fork', 11), '+' + (it.fill || 1)] : ic('home', 11)), h('span', { class: 'wct' }, W.bag[k])); }))
+      : h('div', { class: 'wem' }, '가방이 비었어요', pill('상점 가기', 'store', () => wgo('shop'))),
+    h('div', { class: 'wpr' }, pill('취소', null, () => { S.wpop = { id, gift: false }; render(); }),
+      pill(sel ? `${sel.name} 주기` : '주기', 'gift', () => sel && giveItem(id, sel), true, { disabled: !sel })));
+}
+function giveItem(id, it) {
+  if (!(W.bag[it.id] > 0)) return;
+  W.bag[it.id]--; if (!W.bag[it.id]) delete W.bag[it.id];
+  if (it.kind === 'food') feed(id, it.fill || 1); else (W.house[id] || (W.house[id] = [])).push(it.id);
+  wdirty(); S.wpop = { id, gift: false }; S.wsel = null; toast(`${S.chars[id].name}에게 ${it.name}을(를) 줬어요`); render();
+  giftReact(id, it);
+}
+
+/* 상점: 사면 가방으로 */
+function viewShop() {
+  const tab = S.wtab || 'food', list = [...ITEMS, ...W.items].filter(x => x.kind === tab), sel = S.wsel && itemOf(S.wsel);
+  const seg = h('div', { class: 'wsg' }, [['food', '음식'], ['goods', '물건']].map(([k, t]) => h('button', { class: tab === k ? 'on' : '', 'aria-pressed': String(tab === k), onclick: () => { S.wtab = k; S.wsel = null; S.wreg = null; render(); } }, t)));
+  const grid = h('div', { class: 'wgr' }, list.map(it => h('button', { class: 'wcd' + (S.wsel === it.id ? ' on' : ''), 'aria-pressed': String(S.wsel === it.id), onclick: () => { S.wsel = it.id; S.wreg = null; render(); } },
+    W.bag[it.id] ? h('span', { class: 'wbd', 'aria-label': `가방에 ${W.bag[it.id]}개` }, ic('bag', 12), W.bag[it.id]) : null,
+    itemImg(it, 52), h('b', null, it.name), h('span', { class: 'wmt' }, h('span', null, coinIc(14), it.price), it.kind === 'food' ? h('span', null, ic('fork', 13), '+' + (it.fill || 1)) : null))),
+    h('button', { class: 'wcd add', 'aria-label': '아이템 등록', onclick: () => { S.wreg = { name: '', icon: ICONS_PICK[0], img: '', kind: tab, price: 50, fill: 1 }; S.wsel = null; render(); } }, ic('plus', 22), h('b', null, '등록')));
+  const bar = sel ? h('div', { class: 'wbr' }, itemImg(sel, 34), h('span', { class: 'wbt' }, h('b', null, sel.name), h('span', null, ic('bag', 12), `가방에 ${W.bag[sel.id] || 0}개`)),
+    h('button', { class: 'wbuy', disabled: W.coins < sel.price, onclick: () => buy(sel) }, coinIc(16), W.coins < sel.price ? '돈이 모자라요' : `${sel.price} 사기`)) : null;
+  return [h('div', { class: 'wsc' }, seg, grid), bar, S.wreg ? regPop() : null];
+}
+function buy(it) { if (W.coins < it.price) return; W.coins -= it.price; W.bag[it.id] = (W.bag[it.id] || 0) + 1; wdirty(); toast(`${it.name}을(를) 샀어요`); render(); }
+function regPop() {
+  const r = S.wreg, set = (k, v) => { r[k] = v; S.keepScroll = true; render(); };
+  const pick = ICONS_PICK.map(k => h('button', { class: 'wic' + (!r.img && r.icon === k ? ' on' : ''), 'aria-label': ITEMS.find(x => x.id === k).name + ' 그림', onclick: () => { r.img = ''; set('icon', k); } }, itemImg({ id: k }, 28)));
+  pick.push(h('button', { class: 'wic up' + (r.img ? ' on' : ''), 'aria-label': '그림 올리기', onclick: () => pickFiles(async fs => { const f = fs && fs[0]; if (!f) return; try { r.img = await shrinkImg(f, 128); set('img', r.img); } catch (e) { toast('그림을 읽지 못했어요'); } }) }, r.img ? h('img', { class: 'wi', src: r.img, alt: '', style: { width: '28px', height: '28px' } }) : ic('upload', 18)));
+  const row = (label, ...kids) => h('div', { class: 'wrw' }, h('span', null, label), ...kids);
+  const name = h('input', { class: 'wtx', value: r.name, maxlength: 20, 'aria-label': '이름', placeholder: '이름', oninput: e => { r.name = e.target.value; } });
+  return h('div', { class: 'wpp reg', role: 'dialog', 'aria-label': '아이템 등록' },
+    h('div', { class: 'wph' }, h('b', null, '아이템 등록')),
+    row('이름', name), row('그림', h('div', { class: 'wpk' }, pick)),
+    row('종류', h('div', { class: 'wsg' }, [['food', '음식'], ['goods', '물건']].map(([k, t]) => h('button', { class: r.kind === k ? 'on' : '', onclick: () => set('kind', k) }, t)))),
+    row('가격', h('span', { class: 'wst' }, h('button', { 'aria-label': '내리기', onclick: () => set('price', Math.max(5, r.price - 5)) }, '−'), h('b', null, coinIc(15), r.price), h('button', { 'aria-label': '올리기', onclick: () => set('price', Math.min(999, r.price + 5)) }, '+'))),
+    r.kind === 'food' ? row('배', h('span', { class: 'wcl big' }, [...Array(BELLY_MAX)].map((_, i) => h('button', { class: i < r.fill ? 'on' : '', 'aria-label': `+${i + 1}`, onclick: () => set('fill', i + 1) }))), h('small', null, '+' + r.fill)) : null,
+    h('div', { class: 'wpr' }, pill('취소', null, () => { S.wreg = null; render(); }), pill('등록', null, () => {
+      const nm = (r.name || '').trim(); if (!nm) { toast('이름을 적어 주세요'); return; }
+      const it = { id: 'u_' + uid(), name: nm.slice(0, 20), kind: r.kind, price: r.price, ...(r.kind === 'food' ? { fill: r.fill } : {}), ...(r.img ? { img: r.img } : { icon: r.icon }) };
+      W.items.push(it); wdirty(); S.wreg = null; S.wtab = it.kind; S.wsel = it.id; toast('등록했어요'); render();
+    }, true)));
+}
+function shrinkImg(file, max) { return new Promise((ok, no) => { const rd = new FileReader(); rd.onerror = no; rd.onload = () => { const im = new Image(); im.onerror = no; im.onload = () => { const k = Math.min(1, max / Math.max(im.width, im.height)), c = document.createElement('canvas'); c.width = Math.max(1, Math.round(im.width * k)); c.height = Math.max(1, Math.round(im.height * k)); c.getContext('2d').drawImage(im, 0, 0, c.width, c.height); ok(c.toDataURL('image/png')); }; im.src = rd.result; }; rd.readAsDataURL(file); }); }
+
+/* 집 안: 꺼 둔 캐릭터는 자고 있음, 받은 물건이 놓여 있음 */
+const sleepFrame = ch => { const m = ch.motions.find(x => x.key === 'sit' && x.frames.length), f = m && m.frames[m.frames.length - 1]; return f && ch.frames[f] ? ch.frames[f].src : firstFrame(ch); };   // 앉기 마지막 컷(눈 감음)
+const FSLOT = [[.10, .80], [.66, .70], [.84, .60], [.28, .86], [.52, .84], [.74, .88], [.04, .64], [.92, .84]];
+function viewHouse() {
+  const id = S.wHouse, ch = S.chars[id], c = meta(id); if (!ch || !c) { S.view = 'world'; return viewMap(); }
+  const room = h('div', { class: 'wrm' + (ART.room ? ' img' : ''), style: ART.room ? { backgroundImage: `url("${ART.room}")` } : null, onclick: () => { if (S.wpop) { S.wpop = null; render(); } } });
+  if (!ART.room) room.append(h('i', { class: 'wwin', 'aria-hidden': 'true' }), h('i', { class: 'wflr', 'aria-hidden': 'true' }));
+  const goods = (W.house[id] || []).slice(-FSLOT.length);
+  goods.forEach((k, i) => { const it = itemOf(k); if (!it) return; const [x, y] = FSLOT[i]; room.append(h('span', { class: 'wgd', style: { left: x * 100 + '%', top: y * 100 + '%' }, title: it.name }, itemImg(it, 64))); });
+  if (!c.on) room.append(h('span', { class: 'wsl' }, h('img', { src: sleepFrame(ch), alt: ch.name }), h('span', { class: 'wfb z', 'aria-hidden': 'true' }, 'z')));
+  else room.append(h('span', { class: 'wout' }, '밖에 나가 있어요'));
+  const bar = h('div', { class: 'wbr hs', onclick: e => e.stopPropagation() }, bellyCells(id), h('span', { class: 'sp' }),
+    pill('선물하기', 'gift', () => { S.wpop = { id, gift: true }; S.wsel = null; render(); }),
+    c.on ? pill('집으로', 'doorin', () => setOn(id, false), true) : pill('데리고 나오기', 'doorout', () => setOn(id, true), true));
+  return [room, bar, S.wpop ? petPop(id, true) : null];
+}
+
+/* 선물 받은 시메지 (채팅 화면 위에 떠 있으면): 음식은 먹기 모션 + 먹기 기본 대사, 물건은 하트 */
+async function giftReact(id, it) {
+  const p = E.pets.get(id); if (!p || p.dead || p.state === 'hang' || p.state === 'fall' || p.talk || E.story) return;
+  halt(p); const g = p.gen; p.state = 'rand';
+  const k = it.kind === 'food' ? Object.keys(p.Q).find(x => x.startsWith('r_') && p.Q[x].nm === '먹기') : null;
+  if (k) { await play(p, k, 0); if (g !== p.gen) return; show(p, k); if (!quip(p, 'eat', true)) bubble(p, 'heart', 1400); swapLater(p, 'idle', p.Q[k].dur); return later(p, p.Q[k].dur + 600, () => decide(p)); }
+  show(p, 'idle'); bubble(p, 'heart', 1600); later(p, 1800, () => decide(p));
+}
+
 /* ---------- 엔진 (채팅 화면 위 오버레이) ----------
    매 프레임 메시지를 보내지 않음:
    - 프레임 재생은 모션마다 만든 움직이는 이미지(APNG)를 브라우저가 알아서 돌림
@@ -991,7 +1267,7 @@ async function play(p, key, delay) {   // 띠 그림을 첫 칸으로 돌려놓�
   } catch (e) {}
 }
 
-const BUB = {}, SYMS = {"q": "<g transform=\"rotate(7 32 30)\"><path d=\"M23.6 25.4L25 17.6L39.2 16.6L41 27.2L33 30.2L32.6 36\" fill=\"none\" stroke=\"#111\" stroke-width=\"6.6\" stroke-linejoin=\"miter\" stroke-miterlimit=\"3\"/><polygon points=\"36.6,44.3 32.4,47.0 28.6,45.5 30.6,40.5 34.6,39.9\" fill=\"#111\"/></g>", "bang": "<g transform=\"rotate(-7 32 30)\"><polygon points=\"26,15.6 37.8,14.4 35.8,35.4 29.2,36.2\" fill=\"#111\"/><polygon points=\"36.2,41.8 34.2,46.6 30.2,47.6 28.9,42.1 31.9,39.3\" fill=\"#111\"/></g>", "dots": "<rect x=\"17\" y=\"26.6\" width=\"6.8\" height=\"6.8\" fill=\"#111\"/><rect x=\"28.6\" y=\"26.6\" width=\"6.8\" height=\"6.8\" fill=\"#111\"/><rect x=\"40.2\" y=\"26.6\" width=\"6.8\" height=\"6.8\" fill=\"#111\"/>", "note": "<g transform=\"rotate(5 32 30)\"><polygon points=\"20,39 26,34.5 33.5,36 33,43.5 25,47\" fill=\"#111\"/><polygon points=\"29,17.5 34.6,16.5 34.2,41 28.6,40\" fill=\"#111\"/><polygon points=\"34,16.6 44,22 42.6,31 34.2,25.4\" fill=\"#111\"/></g>", "heart": "<polygon points=\"32,45.5 17.4,31 17,22 23,16.4 29.2,17.4 32.4,22 36,16.8 42.2,16.4 47,22.6 46,31.6\" fill=\"#ff5c8a\"/><polygon points=\"21.6,25.6 22.4,21.6 26,19.8 24.6,23.4\" fill=\"#fff\"/>", "flower": "<polygon points=\"30.2,27.6 24.9,19.1 30.0,13.5 37.8,16.4 33.7,27.5\" fill=\"#ff8fb1\"/><polygon points=\"33.8,27.6 40.5,20.2 47.3,23.5 46.7,31.8 34.9,30.9\" fill=\"#ff8fb1\"/><polygon points=\"34.9,30.9 44.1,34.9 43.1,42.3 35.1,44.5 32.1,33.0\" fill=\"#ff8fb1\"/><polygon points=\"31.9,33.0 30.6,42.9 23.2,44.1 18.9,36.9 29.1,30.9\" fill=\"#ff8fb1\"/><polygon points=\"29.1,30.9 19.3,32.9 15.8,26.3 21.2,19.9 30.2,27.6\" fill=\"#ff8fb1\"/><polygon points=\"36.4,31.2 31.4,33.7 27.4,31.8 30.1,26.3 34.6,26.1\" fill=\"#ffc21a\"/>"};   // 종이를 오린 듯한 기호 그림 (글자 아님)
+const BUB = {}, SYMS = {"fork": "<g transform=\"translate(19 15) scale(1.1)\" fill=\"#111\"><path d=\"M6 2v7a3 3 0 0 0 2 2.8V22h2.4V11.8A3 3 0 0 0 12.4 9V2h-1.8v6h-1V2H7.8v6h-1V2z M16 2c2.4 1 3.6 4 3.6 7.4 0 1.7-1 3-2.4 3.4V22h-2.4V2.2z\"/></g>", "q": "<g transform=\"rotate(7 32 30)\"><path d=\"M23.6 25.4L25 17.6L39.2 16.6L41 27.2L33 30.2L32.6 36\" fill=\"none\" stroke=\"#111\" stroke-width=\"6.6\" stroke-linejoin=\"miter\" stroke-miterlimit=\"3\"/><polygon points=\"36.6,44.3 32.4,47.0 28.6,45.5 30.6,40.5 34.6,39.9\" fill=\"#111\"/></g>", "bang": "<g transform=\"rotate(-7 32 30)\"><polygon points=\"26,15.6 37.8,14.4 35.8,35.4 29.2,36.2\" fill=\"#111\"/><polygon points=\"36.2,41.8 34.2,46.6 30.2,47.6 28.9,42.1 31.9,39.3\" fill=\"#111\"/></g>", "dots": "<rect x=\"17\" y=\"26.6\" width=\"6.8\" height=\"6.8\" fill=\"#111\"/><rect x=\"28.6\" y=\"26.6\" width=\"6.8\" height=\"6.8\" fill=\"#111\"/><rect x=\"40.2\" y=\"26.6\" width=\"6.8\" height=\"6.8\" fill=\"#111\"/>", "note": "<g transform=\"rotate(5 32 30)\"><polygon points=\"20,39 26,34.5 33.5,36 33,43.5 25,47\" fill=\"#111\"/><polygon points=\"29,17.5 34.6,16.5 34.2,41 28.6,40\" fill=\"#111\"/><polygon points=\"34,16.6 44,22 42.6,31 34.2,25.4\" fill=\"#111\"/></g>", "heart": "<polygon points=\"32,45.5 17.4,31 17,22 23,16.4 29.2,17.4 32.4,22 36,16.8 42.2,16.4 47,22.6 46,31.6\" fill=\"#ff5c8a\"/><polygon points=\"21.6,25.6 22.4,21.6 26,19.8 24.6,23.4\" fill=\"#fff\"/>", "flower": "<polygon points=\"30.2,27.6 24.9,19.1 30.0,13.5 37.8,16.4 33.7,27.5\" fill=\"#ff8fb1\"/><polygon points=\"33.8,27.6 40.5,20.2 47.3,23.5 46.7,31.8 34.9,30.9\" fill=\"#ff8fb1\"/><polygon points=\"34.9,30.9 44.1,34.9 43.1,42.3 35.1,44.5 32.1,33.0\" fill=\"#ff8fb1\"/><polygon points=\"31.9,33.0 30.6,42.9 23.2,44.1 18.9,36.9 29.1,30.9\" fill=\"#ff8fb1\"/><polygon points=\"29.1,30.9 19.3,32.9 15.8,26.3 21.2,19.9 30.2,27.6\" fill=\"#ff8fb1\"/><polygon points=\"36.4,31.2 31.4,33.7 27.4,31.8 30.1,26.3 34.6,26.1\" fill=\"#ffc21a\"/>"};   // 종이를 오린 듯한 기호 그림 (글자 아님)
 function bubUrl(sym, right) {   // 살짝 비뚠 네모 말풍선. right = 말풍선이 오른쪽으로 치우침 (꼬리는 왼쪽 아래)
   const key = sym + (right ? 1 : 0);
   if (!BUB[key]) {
@@ -1064,9 +1340,9 @@ function boxUrl(W, H, tip, sc = 0.6) {   // 기호 말풍선(bubUrl) 도형을 �
 }
 
 function unsay(p) { clearTimeout(p.st); if (!p.son || !p.tb) return; p.son = false; safe(p.tb.setStyle('opacity', '0')); safe(p.tb.setStyle('transform', 'translateX(-50%) scale(.3)')); }
-function quip(p, kind) {   // 기본 대사: 가끔만 (확률 + 간격). 띄우면 띄운 시간(ms), 아니면 0 → 부른 쪽이 기호 말풍선
+function quip(p, kind, force) {   // 기본 대사: 가끔만 (확률 + 간격). force = 선물 받을 때처럼 꼭 띄움. 띄우면 띄운 시간(ms), 아니면 0 → 부른 쪽이 기호 말풍선
   const T = TCFG(), list = ((p.ch.talk || {}).lines || {})[kind], now = performance.now();
-  if (!T.on || !list || !list.length || now - (p.qt || 0) < QUIP_GAP || Math.random() >= QUIP_P) return 0;
+  if (!T.on || !list || !list.length || (!force && (now - (p.qt || 0) < QUIP_GAP || Math.random() >= QUIP_P))) return 0;
   const pool = list.length > 1 ? list.filter(x => x !== p.qlast) : list, txt = pool[Math.floor(Math.random() * pool.length)], ms = sayMs(txt);
   p.qt = now; p.qlast = txt; say(p, txt, ms); quipVoice(p, txt); return ms;
 }
@@ -1103,9 +1379,9 @@ async function openStory(p) {
   const d = S.index.storyDay && S.index.storyDay.d === today() ? S.index.storyDay : (S.index.storyDay = { d: today(), n: 0 }); d.n++; dirty(null);
   say(p, '…'); E.llmBusy = (E.llmBusy || 0) + 1;
   const names = cast.map(z => z.ch.name), ask = {
-    daily: `${names[0]}의 평범한 하루 속 짧은 장면을 만들어라. ${names[0]} 혼자 화면 위에서 혼잣말하듯 이야기한다. 마지막에 사용자가 고를 선택지 2개(사용자가 ${names[0]}에게 하는 말이나 행동)와 각 선택지 뒤 ${names[0]}의 반응을 만든다.`,
-    worry: `${names[0]}이(가) 사용자에게 고민을 털어놓는 짧은 장면을 만들어라. 대사는 ${names[0]}만 말하고, 마지막 대사는 사용자에게 의견을 묻는다. 선택지 2개는 사용자의 대답이고, 각 선택지 뒤에 ${names[0]}의 반응을 만든다.`,
-    pair: `${names[0]}와(과) ${names[1]} 사이에 일어나는 짧은 사건 장면을 만들어라. 관계와 각자의 감정(서로 엇갈릴 수 있음)에 맞는 사건으로 한다. 구체적인 일·물건·사건 하나를 중심으로, 두 사람이 번갈아 말하고 대사는 앞 사람 말에 대답하듯 이어진다. 장면 안에서 작은 일이 실제로 벌어지고 끝난다. 마지막에 사용자가 고를 선택지 2개(지켜보는 사용자가 하는 말이나 행동)와 각 선택지 뒤 두 사람의 반응을 만든다.`
+    daily: `${names[0]}의 평범한 하루 속 짧은 장면을 만들어라. ${names[0]} 혼자 화면 위에서 혼잣말하듯 이야기한다. 마지막에 신이 고를 선택지 2개(신이 ${names[0]}에게 하는 말이나 행동)와 각 선택지 뒤 ${names[0]}의 반응을 만든다.`,
+    worry: `${names[0]}이(가) 신에게 고민을 털어놓는 짧은 장면을 만들어라. 대사는 ${names[0]}만 말하고, 마지막 대사는 신에게 의견을 묻는다. 선택지 2개는 신의 대답이고, 각 선택지 뒤에 ${names[0]}의 반응을 만든다.`,
+    pair: `${names[0]}와(과) ${names[1]} 사이에 일어나는 짧은 사건 장면을 만들어라. 관계와 각자의 감정(서로 엇갈릴 수 있음)에 맞는 사건으로 한다. 구체적인 일·물건·사건 하나를 중심으로, 두 사람이 번갈아 말하고 대사는 앞 사람 말에 대답하듯 이어진다. 장면 안에서 작은 일이 실제로 벌어지고 끝난다. 마지막에 신이 고를 선택지 2개(지켜보는 신이 하는 말이나 행동)와 각 선택지 뒤 두 사람의 반응을 만든다.`
   }[kind];
   let sc = null, err = '';
   try {
@@ -1210,7 +1486,7 @@ async function ttsPrep() {   // 기본 대사 음성은 플러그인을 켤 때(
 }
 function quipVoice(p, txt) { const v = TCFG().tts; if (!ttsOn(p.ch) || !v.quip) return; const c = E.qa[p.id], b = c && c.items && c.items[txt]; if (b) playBuf(b64d(b), p); }   // 미리 받아 둔 것만 (요청 없음)
 function hist(p, line) { const a = E.hist[p.id] || (E.hist[p.id] = []); a.push(line); if (a.length > 8) a.shift(); }
-const SYS = '너는 사용자의 화면 위를 돌아다니는 작은 데스크톱 펫(시메지) 캐릭터의 대사를 쓴다. 롤플레이 채팅 내용은 모르고, 주어진 세계관과 성격·말투만 보고 그 캐릭터답게 말한다. 대사만 쓴다. 따옴표, 괄호 지문, 행동 묘사, 설명은 쓰지 않는다. 짧고 자연스러운 구어체로 쓴다. 관계(둘 공통의 사실)와 감정(한쪽이 상대를 어떻게 느끼는지)은 다르다. 두 사람의 감정은 서로 엇갈릴 수 있으니, 각자 자기 쪽 감정대로 말한다. 상대에게 쓰는 말투가 정해져 있으면 그대로 쓴다. 호칭은 상대를 부를 때만 정해진 것을 쓰고, 대사마다 부르지 않는다. 실제 대화처럼 대부분의 대사에는 호칭을 넣지 않는다. 성격·말투에 적힌 말투(반말·존댓말 등)가 기본이고, 관계에서 말투를 따로 정한 상대에게만 그 말투를 쓴다. 대사는 정보 전달이 아니라 실제로 주고받는 대화다. 맥락과 인칭대명사는 생략하고, 서로 아는 것은 설명하지 않는다. 불친절하고 짧게 주고받는다. 감정이나 관계를 대놓고 말하지 않고 말투와 반응으로 드러낸다. 캐릭터는 입체적으로 그린다: 세계관과 설정에 적힌 성격, 과거, 직업, 버릇, 가치관, 콤플렉스가 대사 속에 간접적으로 배어 나오게 한다. 설정을 그대로 읊거나 설명하지 말고, 그 사람만 할 법한 단어 선택, 관심사, 반응, 엉뚱한 디테일로 보여 준다. 겉으로 드러나는 성격과 속마음이 다를 수 있다. 누구나 할 수 있는 무난한 대사는 쓰지 않는다.';
+const SYS = '너는 작은 세계(시메지월드)에 사는 데스크톱 펫(시메지) 캐릭터의 대사를 쓴다. 이 세계의 신은 사용자다. 시메지월드는 신의 화면 위에 있고, 캐릭터들은 신이 있다는 것을 안다. 신은 캐릭터를 집어 올리고, 톡 치고, 쓰다듬고, 말을 건다. 신을 대하는 태도는 그 캐릭터의 성격대로 한다. 세계관과 성격·말투 설정 글 속의 \'나\'는 그 캐릭터 자신이고 신이 아니다. 롤플레이 채팅 내용은 모르고, 주어진 세계관과 성격·말투만 보고 그 캐릭터답게 말한다. 대사만 쓴다. 따옴표, 괄호 지문, 행동 묘사, 설명은 쓰지 않는다. 짧고 자연스러운 구어체로 쓴다. 관계(둘 공통의 사실)와 감정(한쪽이 상대를 어떻게 느끼는지)은 다르다. 두 사람의 감정은 서로 엇갈릴 수 있으니, 각자 자기 쪽 감정대로 말한다. 상대에게 쓰는 말투가 정해져 있으면 그대로 쓴다. 호칭은 상대를 부를 때만 정해진 것을 쓰고, 대사마다 부르지 않는다. 실제 대화처럼 대부분의 대사에는 호칭을 넣지 않는다. 성격·말투에 적힌 말투(반말·존댓말 등)가 기본이고, 관계에서 말투를 따로 정한 상대에게만 그 말투를 쓴다. 대사는 정보 전달이 아니라 실제로 주고받는 대화다. 맥락과 인칭대명사는 생략하고, 서로 아는 것은 설명하지 않는다. 불친절하고 짧게 주고받는다. 감정이나 관계를 대놓고 말하지 않고 말투와 반응으로 드러낸다. 캐릭터는 입체적으로 그린다: 세계관과 설정에 적힌 성격, 과거, 직업, 버릇, 가치관, 콤플렉스가 대사 속에 간접적으로 배어 나오게 한다. 설정을 그대로 읊거나 설명하지 말고, 그 사람만 할 법한 단어 선택, 관심사, 반응, 엉뚱한 디테일로 보여 준다. 겉으로 드러나는 성격과 속마음이 다를 수 있다. 누구나 할 수 있는 무난한 대사는 쓰지 않는다.';
 function who(ch) { const t = tk(ch), w = (t.world || '').trim(), q = (t.persona || '').trim(); return `[${ch.name}]` + (w ? `\n세계관: ${w}` : '') + (q ? `\n성격·말투: ${q}` : ''); }
 function relLine(a, b) { const r = relOf(a, b); if (!r) return `${a.name} → ${b.name} 감정: 따로 정한 관계 없음`; const g = relTags(a, b); const call = (r.call || '').trim(), tone = (r.tone || '').trim(); return `${a.name} → ${b.name} 감정: ${g.length ? g.join(', ') : '평범'}${(r.desc || '').trim() ? ` (${a.name}의 설명: ${r.desc.trim()})` : ''}${call ? `\n  ${a.name}이(가) ${b.name}을(를) 부를 때 쓰는 호칭: "${call}" (부를 때만, 매번 부르지 않음)` : ''}${tone ? `\n  ${a.name}이(가) ${b.name}에게 쓰는 말투: ${tone}` : ''}`; }
 function pairBlock(a, b) { const bd = bondOf(a, b); return `${a.name}와(과) ${b.name}의 관계 (둘 공통): ${bd.length ? bd.join(', ') : '정해진 관계 없음'}\n${relLine(a, b)}\n${relLine(b, a)}`; }
@@ -1258,7 +1534,7 @@ function mutter(p, i = 0, n = 2 + Math.floor(Math.random() * 2)) {   // 혼잣�
 async function solo(p) {   // 혼잣말 대사 (중얼거릴 때 톡 치면)
   const g = p.gen; p.sk2 = performance.now(); p.state = 'solo'; E.llmBusy = (E.llmBusy || 0) + 1; say(p, '…');
   let txt = '';
-  try { const r = recent(p); txt = oneLine(await llm(`${who(p.ch)}${rels(p.ch)}\n\n지금 ${p.ch.name}은(는) 사용자의 화면 구석에서 혼자 ${DOING.idle}.${r ? `\n최근에 한 말 (내용만 참고. 똑같이 반복하지 말고, 이 말투는 따라 하지 말 것):\n${r}` : ''}\n\n${(tp => tp ? `혼잣말 주제: ${tp}\n` : '')(topic())}${p.ch.name}의 혼잣말 한 마디를 30자 안쪽으로 써라. 막연한 기분 말고 구체적인 일·물건에 대한 한마디로.`), p.ch.name); } catch (e) { talkErr(e); }
+  try { const r = recent(p); txt = oneLine(await llm(`${who(p.ch)}${rels(p.ch)}\n\n지금 ${p.ch.name}은(는) 시메지월드 구석에서 혼자 ${DOING.idle}.${r ? `\n최근에 한 말 (내용만 참고. 똑같이 반복하지 말고, 이 말투는 따라 하지 말 것):\n${r}` : ''}\n\n${(tp => tp ? `혼잣말 주제: ${tp}\n` : '')(topic())}${p.ch.name}의 혼잣말 한 마디를 30자 안쪽으로 써라. 막연한 기분 말고 구체적인 일·물건에 대한 한마디로.`), p.ch.name); } catch (e) { talkErr(e); }
   E.llmBusy--; if (g !== p.gen || p.dead) return;
   if (!txt) { unsay(p); p.state = 'idle'; return later(p, rand(800, 2000), () => decide(p)); }
   const ms = sayMs(txt); hist(p, `${p.ch.name}: ${txt}`); show(p, 'talk'); say(p, txt, ms); swapLater(p, 'idle', ms); voice(p.ch, txt, p);
@@ -1271,7 +1547,7 @@ async function chatLLM(p, q) {   // 시메지끼리 대화 대사 (대화 중에
   let lines = [];
   try {
     const r = [recent(p), recent(q)].filter(Boolean).join('\n');
-    lines = pairLines(await llm(`${who(p.ch)}\n\n${who(q.ch)}\n\n관계\n${pairBlock(p.ch, q.ch)}${r ? `\n\n최근에 한 말 (내용만 참고. 똑같이 반복하지 말고, 이 말투는 따라 하지 말 것):\n${r}` : ''}\n\n${(tp => tp ? `대화 주제: ${tp} (이 주제로 이야기한다)\n` : '')(topic())}사용자의 화면 위에서 ${p.ch.name}이(가) ${q.ch.name}에게 다가가 말을 건다. 주제 안에서 구체적인 일·물건·사건 하나를 붙잡고, 그걸 두고 관계에 맞게 둘이 주고받는 대화를 ${n}줄 써라. 앞 사람 말에 대답하듯 이어지고, 끝에는 작은 결말(삐짐, 들킴, 약속, 말 돌리기, 한 방 먹이기 등)이 있다. 한 줄에 한 명씩 "이름: 대사" 형식으로, 대사는 30자 안쪽. ${p.ch.name}이(가) 먼저 말한다.`), p, q).slice(0, n);
+    lines = pairLines(await llm(`${who(p.ch)}\n\n${who(q.ch)}\n\n관계\n${pairBlock(p.ch, q.ch)}${r ? `\n\n최근에 한 말 (내용만 참고. 똑같이 반복하지 말고, 이 말투는 따라 하지 말 것):\n${r}` : ''}\n\n${(tp => tp ? `대화 주제: ${tp} (이 주제로 이야기한다)\n` : '')(topic())}시메지월드에서 ${p.ch.name}이(가) ${q.ch.name}에게 다가가 말을 건다. 주제 안에서 구체적인 일·물건·사건 하나를 붙잡고, 그걸 두고 관계에 맞게 둘이 주고받는 대화를 ${n}줄 써라. 앞 사람 말에 대답하듯 이어지고, 끝에는 작은 결말(삐짐, 들킴, 약속, 말 돌리기, 한 방 먹이기 등)이 있다. 한 줄에 한 명씩 "이름: 대사" 형식으로, 대사는 30자 안쪽. ${p.ch.name}이(가) 먼저 말한다.`), p, q).slice(0, n);
   } catch (e) { talkErr(e); }
   E.llmBusy--; if (p.talk !== q || q.talk !== p || p.dead || q.dead) return;
   unsay(p); if (!lines.length) { p.llmChat = q.llmChat = false; return chat(p, q, 0, 3); }
@@ -1331,10 +1607,10 @@ async function closeTalk(sent) {   // sent = 말을 보냄 → 대답을 기다�
   const p = E.pets.get(t.id); if (p && p.state === 'listen') later(p, rand(600, 1500), () => decide(p));   // 그냥 닫음 → 잠시 뒤 다시 돌아다님 (화면 닫기를 기다리지 않음: 그 사이 대답을 기다리기 시작하면 끊겼음)
   try { await R.hideContainer(); } catch (e) {}
 }
-async function reply(p, text) {   // 사용자가 건 말에 대답
-  if (p.dead) return; halt(p); const g = p.gen; p.state = 'listen'; show(p, 'still'); say(p, '…'); hist(p, `사용자: ${text}`);
+async function reply(p, text) {   // 신이 건 말에 대답
+  if (p.dead) return; halt(p); const g = p.gen; p.state = 'listen'; show(p, 'still'); say(p, '…'); hist(p, `신: ${text}`);
   let txt = '', err = '';
-  try { const r = recent(p); txt = oneLine(await llm(`${who(p.ch)}${rels(p.ch)}\n\n최근 대화 (내용만 참고. 이 말투는 따라 하지 말 것):\n${r}\n\n사용자가 화면 위의 ${p.ch.name}을(를) 톡 치고 말을 걸었다. 마지막 말에 대한 ${p.ch.name}의 대답 한 마디를 40자 안쪽으로 써라.`), p.ch.name); if (!txt) err = '보조 모델이 빈 답을 보냄'; } catch (e) { err = talkErr(e); }
+  try { const r = recent(p); txt = oneLine(await llm(`${who(p.ch)}${rels(p.ch)}\n\n최근 대화 (내용만 참고. 이 말투는 따라 하지 말 것):\n${r}\n\n신이 ${p.ch.name}을(를) 톡 치고 말을 걸었다. 마지막 말에 대한 ${p.ch.name}의 대답 한 마디를 40자 안쪽으로 써라.`), p.ch.name); if (!txt) err = '보조 모델이 빈 답을 보냄'; } catch (e) { err = talkErr(e); }
   if (g !== p.gen || p.dead) return;
   if (!txt) { S.talkErr = err; say(p, '요청 실패: ' + err, 6000); p.state = 'idle'; return later(p, 6200, () => decide(p)); }   // 실패 이유를 그대로 보여 줌
   const ms = sayMs(txt) + 800; hist(p, `${p.ch.name}: ${txt}`); show(p, 'talk'); say(p, txt, ms); swapLater(p, 'idle', ms); voice(p.ch, txt, p);
@@ -1371,13 +1647,15 @@ async function decide(p) {
   const soloW = ai && T.solo > 0 && now - (p.sk2 || 0) > GAP[T.solo] ? 1.5 : 0;   // 혼잣말: 시메지마다 설정한 간격이 지나야 (기호 말풍선만, 대사는 톡 치면)
   const fan = [...E.pets.values()].find(q => near(q) && !q.dead && Math.abs(curX(q) - p.x) > (p.D + q.D) * 0.45 && (relTags(p.ch, q.ch).includes('집착') || relTags(p.ch, q.ch).includes('좋아함')));
   const fanW = !fan ? 0 : relTags(p.ch, fan.ch).includes('집착') ? 7 : 1.5;   // 집착: 자꾸 따라감 / 좋아함: 가끔 다가감
-  const opts = [['idle', 3], ['walk', 5], ['sit', p.Q.sit ? 2 : 0], ['talk', talkW], ['solo', soloW], ['bang', ai && storyOk() ? 2 : 0], ['follow', fanW], ...rnd.map(k => [k, p.Q[k].w * 0.6])];
+  const hg = hungry(p.id);   // 배고프면 힘 빠짐: 덜 걷고 더 앉고, 가끔 포크 말풍선
+  const opts = [['idle', 3], ['walk', hg ? 1.5 : 5], ['sit', p.Q.sit ? (hg ? 6 : 2) : 0], ['hunger', hg ? 2 : 0], ['talk', talkW], ['solo', soloW], ['bang', ai && storyOk() ? 2 : 0], ['follow', fanW], ...rnd.map(k => [k, p.Q[k].w * 0.6])];
   let r = Math.random() * opts.reduce((a, o) => a + o[1], 0), pick = 'idle'; for (const [k, w] of opts) { r -= w; if (r <= 0) { pick = k; break; } }
   if (force) pick = 'walk';
   if (pick === 'talk') { if (both) E.pairT = now; return talk(p, mate, lo, hi); }
   if (pick === 'solo') return mutter(p);
   if (pick === 'bang') { showBang(p); p.state = 'idle'; show(p, 'idle'); return later(p, rand(4000, 8000), () => decide(p)); }
   if (pick === 'follow') return follow(p, fan, lo, hi);
+  if (pick === 'hunger') { show(p, p.Q.sit ? 'sit' : 'idle'); p.state = p.Q.sit ? 'sit' : 'idle'; const ms = quip(p, 'hungry'); if (!ms) bubble(p, 'fork', 1800); return later(p, rand(4000, 8000), () => { show(p, 'idle'); later(p, rand(800, 2000), () => decide(p)); }); }
   if (pick === 'walk') {
     const run = !!p.Q.run && (force ? true : Math.random() < 0.3);   // 달리기 그림이 있으면 가끔 달려감
     let dir = force ? force.dir : p.x - lo < 40 ? 1 : hi - p.x < 40 ? -1 : (Math.random() < 0.5 ? -1 : 1); if (force && (dir > 0 ? hi - p.x : p.x - lo) < 60) dir = -dir;
@@ -1541,16 +1819,20 @@ const DEFAULT_CHAR = {"name":"백휘성","unit":496,"r0":144,"pool":[],"frames":
 
 /* ---------- 시작 ---------- */
 async function openUI() { render(); await R.showContainer('fullscreen'); backdrop(true); }
-async function closeUI() { pvTok++; await flush(); backdrop(false); await R.hideContainer(); E.asked = false; engineSync(); ttsPrep(); }   // 설정을 닫을 때 바뀐 기본 대사 음성도 준비
+const openWorld = () => { S.view = 'world'; S.wpop = null; S.fromWorld = false; return openUI(); };   // 햄버거 메뉴: 시메지월드
+const openSettings = () => { if (WVIEWS.has(S.view)) S.view = 'home'; S.fromWorld = false; return openUI(); };   // 리스 설정 > 플러그인: 설정 화면
+async function closeUI() { pvTok++; mapTok++; await flush(); await wflush(); backdrop(false); await R.hideContainer(); E.asked = false; engineSync(); ttsPrep(); }   // 설정을 닫을 때 바뀐 기본 대사 음성도 준비
 
 document.head.append(h('style', null, CSS));
 document.body.append(h('div', { id: 'ov' }));
-document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (S.tbox) return closeTalk(); if (S.fpop) { S.fpop = null; return render(); } if (!S.popup && !S.rename) closeUI(); });
+document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (S.tbox) return closeTalk(); if (S.fpop) { S.fpop = null; return render(); } if (S.wpop || S.wreg) { S.wpop = null; S.wreg = null; return render(); } if (!S.popup && !S.rename) closeUI(); });
 await loadAll();
+await loadWorld();
 try { E.fishKey = await store.get(FKEY, ''); } catch (e) {}
 ttsPrep();   // 플러그인을 켤 때 기본 대사 음성을 한꺼번에 받아 둠 (이미 받은 것은 건너뜀)
 const NAME = 'RISU SHIMEJI', EMOJI = '💨';   // 대표 이모지 (메뉴 아이콘)
-try { await R.registerSetting(NAME, openUI, EMOJI, 'html'); } catch (e) { console.log('shimeji: registerSetting failed', e); }
-try { await R.registerButton({ name: NAME, icon: EMOJI, iconType: 'html', location: 'hamburger' }, openUI); } catch (e) {}
+try { await R.registerSetting(NAME, openSettings, EMOJI, 'html'); } catch (e) { console.log('shimeji: registerSetting failed', e); }
+try { await R.registerButton({ name: NAME, icon: EMOJI, iconType: 'html', location: 'hamburger' }, openWorld); } catch (e) {}
+try { await R.addRisuChatListener('output', onReply); } catch (e) { console.log('shimeji: chat listener failed', e); }   // AI 답이 올 때마다 돈
 try { await R.onUnload(async () => { await backdrop(false); for (const id of [...E.pets.keys()]) await killPet(id); }); } catch (e) {}
 engineSync();
