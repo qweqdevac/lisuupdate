@@ -1,7 +1,7 @@
 //@name shimeji_pets
 //@display-name RISU SHIMEJI
 //@api 3.0
-//@version 1.0.2
+//@version 1.0.3
 //@update-url https://raw.githubusercontent.com/qweqdevac/lisuupdate/main/risu-shimeji.js
 
 // RISU SHIMEJI — RisuAI 시메지 플러그인
@@ -1832,7 +1832,8 @@ try { E.fishKey = await store.get(FKEY, ''); } catch (e) {}
 ttsPrep();   // 플러그인을 켤 때 기본 대사 음성을 한꺼번에 받아 둠 (이미 받은 것은 건너뜀)
 const NAME = 'RISU SHIMEJI', EMOJI = '💨';   // 대표 이모지 (메뉴 아이콘)
 try { await R.registerSetting(NAME, openSettings, EMOJI, 'html'); } catch (e) { console.log('shimeji: registerSetting failed', e); }
-try { await R.registerButton({ name: NAME, icon: EMOJI, iconType: 'html', location: 'hamburger' }, openWorld); } catch (e) {}
+try { await R.registerButton({ name: '시메지월드', icon: EMOJI, iconType: 'html', location: 'chat' }, openWorld); } catch (e) { console.log('shimeji: chat menu button failed', e); }   // 채팅 화면 ≡ 메뉴 (리스의 'hamburger'는 왼쪽 사이드바 아이콘 줄)
+try { await R.registerButton({ name: NAME, icon: EMOJI, iconType: 'html', location: 'hamburger' }, openWorld); } catch (e) {}   // 왼쪽 사이드바 💨 아이콘
 try { await R.addRisuChatListener('output', onReply); } catch (e) { console.log('shimeji: chat listener failed', e); }   // AI 답이 올 때마다 돈
 try { await R.onUnload(async () => { await backdrop(false); for (const id of [...E.pets.keys()]) await killPet(id); }); } catch (e) {}
 engineSync();
